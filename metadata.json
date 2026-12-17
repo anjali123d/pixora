@@ -1,0 +1,6 @@
+{
+  "name": "Pixora",
+  "description": "AI-powered photo editing and creative design studio with layered editing, adjustments, filters, drawing, typography, templates, and local-first project storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
